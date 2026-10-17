@@ -1,0 +1,11 @@
+# Local scratch, backups, and generated caches
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+work/
+backups/
+*.log
+.env
+.env.*
+!.env.example

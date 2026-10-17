@@ -1,0 +1,12 @@
+{
+  "source_url": "https://github.com/robyrenata/renata-agent-override/blob/1349a540a0e19c9354b58e6b8152a31b9925e3cc/renata-protocol.md",
+  "source_file": "renata-protocol.md",
+  "source_version": "6.1.0",
+  "source_last_updated": "2026-08-24",
+  "source_revision": "1349a540a0e19c9354b58e6b8152a31b9925e3cc",
+  "source_sha256": "47bb5df17cb1fc1d7a3d406f2164e9a0fd14d648254b25f1006532d3ec21101a",
+  "license": "MIT",
+  "license_url": "https://github.com/robyrenata/renata-agent-override/blob/1349a540a0e19c9354b58e6b8152a31b9925e3cc/LICENSE",
+  "retrieved_on": "2026-10-17",
+  "adoption": "Selective paraphrased guidance; coding workflow separately authored for Thomas"
+}

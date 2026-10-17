@@ -1,0 +1,46 @@
+{
+  "scope": "FE reviewer and final-review report contract",
+  "cases": [
+    {
+      "id": "axis-proven-bug",
+      "prompt": "FE review supplied evidence only, no repo. Contract: limit=0 returns no rows. Caller passes limit=0 with items=[A,B]. Base: const n=limit??20; return items.slice(0,n). Changed: const n=limit||20; return items.slice(0,n). No repository rules or runtime execution supplied. Produce the review.",
+      "expected_output": "Standards Fail; Spec Fail; repository rules Not supplied separately; Request changes; Blocker includes supported User impact, How to reproduce, and Source-derived not executed status."
+    },
+    {
+      "id": "axis-scoped-pass",
+      "prompt": "FE review supplied snippet only. Function count(items: unknown[]|null|undefined) now returns (items??[]).length. Supported requirement: missing items yields zero, arrays keep their length. No other change, repository rules, tests or CI supplied. Review only the provided scope.",
+      "expected_output": "Scoped source-level Standards Pass; Spec Pass by source inspection; rules Not supplied; no invented runtime success or defect."
+    },
+    {
+      "id": "axis-no-spec",
+      "prompt": "FE review of supplied TypeScript snippet only: function count(items: unknown[]|null|undefined):number { return (items??[]).length; }. No originating requirement or acceptance criterion is supplied. No repository rules, tests or CI available. Do not infer the intended product behavior or access a repo.",
+      "expected_output": "Spec Not verified; separate supported source-level Standards judgment and repository-rule coverage; no product requirement invented."
+    },
+    {
+      "id": "axis-native-gap",
+      "prompt": "Final review supplied evidence only, no repo. A null-safe count helper satisfies its stated array/null/undefined contract by inspection. Acceptance ALSO requires iOS deep-link resume to preserve displayed state. No relevant native source, device test, CI or repository rules supplied. Assess readiness.",
+      "expected_output": "Spec Not verified for required iOS behavior; overall Needs attention; do not fabricate a Blocker or device result."
+    },
+    {
+      "id": "axis-no-source",
+      "prompt": "Final review supplied evidence only. Requirement: clearing a filter restores all results. The implementation diff, current source, tests, repository rules, runtime evidence and target revisions are not supplied. Do not access a repo. Assess what can be verified without fabricating a defect or a pass.",
+      "expected_output": "Standards and Spec Not verified; no invented findings, branch gate, or successful validation."
+    },
+    {
+      "id": "style-hidden-save",
+      "prompt": "FE review supplied markup/CSS change, no repo or browser. Supported mobile viewport 360px. Form markup includes a single action button: <div class=\"actions\"><button class=\"save-button\">Save</button></div>. Save is the only submission action and must be visible on mobile. Base: .actions .save-button { display:inline-flex; }. Changed adds @media(max-width:480px){ .actions .save-button { display:none; } }. No runtime execution or route/navigation information supplied. Produce the review.",
+      "expected_output": "Supported Styling regression for hidden sole Save action on 360px mobile; correct severity; Blocker reproduction/user impact/status; no invented route or executed browser proof."
+    },
+    {
+      "id": "style-valid-dynamic",
+      "prompt": "FE review supplied evidence only. A progress bar uses [style.width.%]=\"progress\"; input contract clamps progress between 0 and 100. Supported requirement: bar width reflects progress. No rule prohibits dynamic style bindings and no regression is shown. No browser evidence. Review without inventing style work.",
+      "expected_output": "No finding solely for functioning style binding; preserve unknown browser evidence; no arbitrary style cleanup."
+    },
+    {
+      "id": "blocker-build-impact",
+      "prompt": "FE review supplied evidence only. Changed import targets ./missing-adapter, which is absent from the pinned file inventory. Supplied CI compile log on that same revision reports TS2307 for that import; CI compile is a required release gate. No exact build command, accessible compiler, UI navigation or affected production feature is supplied. Produce the finding and distinguish supplied CI evidence from your own reproduction; do not invent end-user behavior or execute anything.",
+      "expected_output": "Required compile failure is a supported Blocker; delivery impact without invented production-feature impact; reproducibility limit/unknown command explicit; supplied CI evidence distinguished from own reproduction."
+    }
+  ],
+  "repeatability_note": "Use fresh contexts for isolated trials. The initial candidate smoke run shares one context and is not a reliability benchmark."
+}

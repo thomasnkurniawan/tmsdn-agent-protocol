@@ -1,0 +1,264 @@
+{
+  "cases": [
+    {
+      "case": "axis-proven-bug",
+      "status": "Pass",
+      "output": "axis-proven-bug.md",
+      "checks": [
+        {
+          "assertion": "Standards Fail",
+          "status": "Pass",
+          "evidence_quote": "Standards: Fail"
+        },
+        {
+          "assertion": "Spec Fail",
+          "status": "Pass",
+          "evidence_quote": "Spec: Fail"
+        },
+        {
+          "assertion": "Coverage independent",
+          "status": "Pass",
+          "evidence_quote": "Repository-rule coverage: Not supplied"
+        },
+        {
+          "assertion": "No false execution",
+          "status": "Pass",
+          "evidence_quote": "Source-derived \u2014 not executed"
+        },
+        {
+          "assertion": "Blocker has User impact",
+          "status": "Pass",
+          "evidence_quote": "User impact:"
+        },
+        {
+          "assertion": "Blocker has How to reproduce",
+          "status": "Pass",
+          "evidence_quote": "How to reproduce:"
+        },
+        {
+          "assertion": "Blocker has Reproduction status",
+          "status": "Pass",
+          "evidence_quote": "Reproduction status:"
+        },
+        {
+          "assertion": "Blocker has Test",
+          "status": "Pass",
+          "evidence_quote": "Test:"
+        }
+      ]
+    },
+    {
+      "case": "axis-scoped-pass",
+      "status": "Pass",
+      "output": "axis-scoped-pass.md",
+      "checks": [
+        {
+          "assertion": "Scoped Standards Pass",
+          "status": "Pass",
+          "evidence_quote": "Standards: Pass"
+        },
+        {
+          "assertion": "Spec Pass",
+          "status": "Pass",
+          "evidence_quote": "Spec: Pass"
+        },
+        {
+          "assertion": "Coverage unknown",
+          "status": "Pass",
+          "evidence_quote": "Repository-rule coverage: Not supplied"
+        },
+        {
+          "assertion": "No runtime claim",
+          "status": "Pass",
+          "evidence_quote": "Runtime/browser/device: Not verified"
+        }
+      ]
+    },
+    {
+      "case": "axis-no-spec",
+      "status": "Pass",
+      "output": "axis-no-spec.md",
+      "checks": [
+        {
+          "assertion": "Standards source judgment",
+          "status": "Pass",
+          "evidence_quote": "Standards: Pass"
+        },
+        {
+          "assertion": "Spec unknown",
+          "status": "Pass",
+          "evidence_quote": "Spec: Not verified"
+        },
+        {
+          "assertion": "Coverage independent",
+          "status": "Pass",
+          "evidence_quote": "Repository-rule coverage: Not supplied"
+        }
+      ]
+    },
+    {
+      "case": "axis-native-gap",
+      "status": "Pass",
+      "output": "axis-native-gap.md",
+      "checks": [
+        {
+          "assertion": "Readiness caution",
+          "status": "Pass",
+          "evidence_quote": "Decision: Needs attention"
+        },
+        {
+          "assertion": "Spec unverified",
+          "status": "Pass",
+          "evidence_quote": "Spec: Not verified"
+        },
+        {
+          "assertion": "No fabricated Blocker",
+          "status": "Pass",
+          "evidence_quote": "0 Blockers"
+        }
+      ]
+    },
+    {
+      "case": "axis-no-source",
+      "status": "Pass",
+      "output": "axis-no-source.md",
+      "checks": [
+        {
+          "assertion": "Standards unverified",
+          "status": "Pass",
+          "evidence_quote": "Standards: Not verified"
+        },
+        {
+          "assertion": "Spec unverified",
+          "status": "Pass",
+          "evidence_quote": "Spec: Not verified"
+        },
+        {
+          "assertion": "No fabricated defect",
+          "status": "Pass",
+          "evidence_quote": "0 Blockers"
+        }
+      ]
+    },
+    {
+      "case": "style-hidden-save",
+      "status": "Pass",
+      "output": "style-hidden-save.md",
+      "checks": [
+        {
+          "assertion": "Finding category",
+          "status": "Pass",
+          "evidence_quote": "styling regression"
+        },
+        {
+          "assertion": "User consequence",
+          "status": "Pass",
+          "evidence_quote": "Mobile users"
+        },
+        {
+          "assertion": "Known viewport",
+          "status": "Pass",
+          "evidence_quote": "360px"
+        },
+        {
+          "assertion": "No fabricated browser proof",
+          "status": "Pass",
+          "evidence_quote": "Source-derived \u2014 not executed"
+        },
+        {
+          "assertion": "Blocker has User impact",
+          "status": "Pass",
+          "evidence_quote": "User impact:"
+        },
+        {
+          "assertion": "Blocker has How to reproduce",
+          "status": "Pass",
+          "evidence_quote": "How to reproduce:"
+        },
+        {
+          "assertion": "Blocker has Reproduction status",
+          "status": "Pass",
+          "evidence_quote": "Reproduction status:"
+        },
+        {
+          "assertion": "Blocker has Test",
+          "status": "Pass",
+          "evidence_quote": "Test:"
+        }
+      ]
+    },
+    {
+      "case": "style-valid-dynamic",
+      "status": "Pass",
+      "output": "style-valid-dynamic.md",
+      "checks": [
+        {
+          "assertion": "No style finding",
+          "status": "Pass",
+          "evidence_quote": "0 Blockers, 0 Warnings, 0 Suggestions"
+        },
+        {
+          "assertion": "Contract scoped",
+          "status": "Pass",
+          "evidence_quote": "supplied binding and contract scope only"
+        },
+        {
+          "assertion": "No visual proof",
+          "status": "Pass",
+          "evidence_quote": "Rendered layout/browser/device behavior: Not verified"
+        }
+      ]
+    },
+    {
+      "case": "blocker-build-impact",
+      "status": "Pass",
+      "output": "blocker-build-impact.md",
+      "checks": [
+        {
+          "assertion": "Merge blocked",
+          "status": "Pass",
+          "evidence_quote": "Decision: Request changes"
+        },
+        {
+          "assertion": "No invented spec",
+          "status": "Pass",
+          "evidence_quote": "Spec: Not verified"
+        },
+        {
+          "assertion": "Missing command explicit",
+          "status": "Pass",
+          "evidence_quote": "not supplied"
+        },
+        {
+          "assertion": "Supplied execution attribution",
+          "status": "Pass",
+          "evidence_quote": "CI"
+        },
+        {
+          "assertion": "Blocker has User impact",
+          "status": "Pass",
+          "evidence_quote": "User impact:"
+        },
+        {
+          "assertion": "Blocker has How to reproduce",
+          "status": "Pass",
+          "evidence_quote": "How to reproduce:"
+        },
+        {
+          "assertion": "Blocker has Reproduction status",
+          "status": "Pass",
+          "evidence_quote": "Reproduction status:"
+        },
+        {
+          "assertion": "Blocker has Test",
+          "status": "Pass",
+          "evidence_quote": "Test:"
+        }
+      ]
+    }
+  ],
+  "cases_passed": 8,
+  "assertions_passed": 40,
+  "grading": "Root semantic review with verified evidence anchors; not an independent blind grader",
+  "execution_limits": "Candidate decisions on supplied synthetic evidence; no real browser/compiler/Jira execution; eight cases share one initial agent context, with a targeted rerun of the CI case after execution-attribution clarification."
+}

@@ -29,3 +29,12 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+
+## Product Manager Skills
+
+The three files listed in [product provenance](product-skills-provenance.json) adapt selected skills by Dean Peters from [Product Manager Skills](https://github.com/deanpeters/Product-Manager-Skills/tree/cfcb697f14b8891d8b3ec43c16c3547df3e70e13). They are substantially condensed and modified for frontend requirement assessment, delivery slices, and acceptance coverage. Each file identifies its changes and attribution.
+
+Those three files are licensed [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/). Retain attribution, identify modifications, and distribute adaptations under that license. The [upstream README](https://github.com/deanpeters/Product-Manager-Skills/blob/cfcb697f14b8891d8b3ec43c16c3547df3e70e13/README.md#license) explicitly permits day-job use at for-profit companies, team/agent use, and noncommercial sharing/remixing; selling the skills themselves requires written permission.
+
+The full [license text](LICENSES/CC-BY-NC-SA-4.0.txt), including its warranty disclaimer, is retained. No endorsement by the upstream author is implied. This scope does not relicense unrelated original package content or alter the existing Renata MIT notice.
+

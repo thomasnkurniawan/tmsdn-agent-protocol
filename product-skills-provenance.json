@@ -1,0 +1,60 @@
+{
+  "source_url": "https://github.com/deanpeters/Product-Manager-Skills",
+  "source_revision": "cfcb697f14b8891d8b3ec43c16c3547df3e70e13",
+  "retrieved_on": "2026-10-30",
+  "author": "Dean Peters",
+  "license": "CC-BY-NC-SA-4.0",
+  "license_url": "https://github.com/deanpeters/Product-Manager-Skills/blob/cfcb697f14b8891d8b3ec43c16c3547df3e70e13/LICENSE",
+  "usage_clarification_url": "https://github.com/deanpeters/Product-Manager-Skills/blob/cfcb697f14b8891d8b3ec43c16c3547df3e70e13/README.md#license",
+  "source_files": [
+    {
+      "path": "skills/problem-statement/SKILL.md",
+      "git_blob_sha": "81ec7c2674f60b6ff29e833d4461cd65f612ece8"
+    },
+    {
+      "path": "skills/incoming-request-advisor/SKILL.md",
+      "git_blob_sha": "1f34548fbbb73059eb9a46702a204fc7da7a1722"
+    },
+    {
+      "path": "skills/prd-development/SKILL.md",
+      "git_blob_sha": "0d0a6aaef10bc77b69dfd4db465b894677b23309"
+    },
+    {
+      "path": "skills/epic-hypothesis/SKILL.md",
+      "git_blob_sha": "8490f0196f716d57d8b87fbe0dc5a195b8c1cfd3"
+    },
+    {
+      "path": "skills/user-story/SKILL.md",
+      "git_blob_sha": "76d91cc7881e1e7cd19dcf7588ddcf71b31a9184"
+    },
+    {
+      "path": "skills/user-story-splitting/SKILL.md",
+      "git_blob_sha": "35663b9d33eaab09b98ff701d148944412c2bcf8"
+    },
+    {
+      "path": "skills/epic-breakdown-advisor/SKILL.md",
+      "git_blob_sha": "f5e688d6db90b7356fd3f0cb8585ab056c631dfe"
+    },
+    {
+      "path": "skills/user-story-mapping/SKILL.md",
+      "git_blob_sha": "fdc950995abfb63649ba8f5bb2122cc537f900a9"
+    },
+    {
+      "path": "skills/prioritization-advisor/SKILL.md",
+      "git_blob_sha": "f0e934f686c13fc751bac761071c2872c0c53798"
+    }
+  ],
+  "adapted_files": [
+    "skills/product-requirements/SKILL.md",
+    "skills/jira-planning-framework/references/story-delivery.md",
+    "skills/jublia-primary-test/references/acceptance-coverage.md"
+  ],
+  "license_scope": "The three adapted files listed above. Existing skill entrypoints receive only original reference-routing sentences; unrelated package content retains its existing licensing status.",
+  "adoption": "Selective consolidation for frontend requirement assessment, Jira story delivery, and acceptance-to-case coverage. No upstream scripts, templates, agents, or workshop dependency tree installed.",
+  "omitted_categories": [
+    "Marketing, positioning, pricing and acquisition",
+    "Market sizing, competitive intelligence and business finance",
+    "Executive/career coaching",
+    "Other authoring, agent orchestration and generic tooling overlaps"
+  ]
+}

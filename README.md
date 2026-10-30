@@ -1,6 +1,6 @@
 # TMSDN Agent Protocol
 
-Ten reusable workflows for evidence-first engineering, frontend review, QA, planning, and clear writing. The core agreement is to be a thinking partner, inspect evidence before acting, and ask only when permission, product intent, or a consequential tradeoff is unresolved.
+Eleven reusable workflows for evidence-first engineering, frontend review, QA, planning, and clear writing. The core agreement is to be a thinking partner, inspect evidence before acting, and ask only when permission, product intent, or a consequential tradeoff is unresolved.
 
 ## Workflows
 
@@ -14,21 +14,24 @@ Ten reusable workflows for evidence-first engineering, frontend review, QA, plan
 | Technical investigation | [research](skills/research/SKILL.md) |
 | PR title and description | [jublia-pr-description](skills/jublia-pr-description/SKILL.md) |
 | Primary-test scenarios | [jublia-primary-test](skills/jublia-primary-test/SKILL.md) |
+| Product request or PRD drafting/review | [product-requirements](skills/product-requirements/SKILL.md) |
 | Jira delivery planning | [jira-planning-framework](skills/jira-planning-framework/SKILL.md) |
 | Incident and root-cause analysis | [jublia-issue-analysis](skills/jublia-issue-analysis/SKILL.md) |
 
 ## Set up a tool
 
 1. Make the repository accessible to the target agent. [AGENTS.md](AGENTS.md) routes work to the relevant skill; load only the instructions and references needed for the task.
-2. Install all ten sibling folders under `skills/` through the tool's supported Agent Skills discovery mechanism. `final-review` depends on the reviewer and checklist, and the working protocol links to engineering-standards. Keep those relative relationships intact.
+2. Install all eleven sibling folders under `skills/` through the tool's supported Agent Skills discovery mechanism. `final-review` depends on the reviewer and checklist, and the working protocol links to engineering-standards. Keep those relative relationships intact.
 3. For Codex, merge [the global working-agreements template](adapters/codex/AGENTS.md) into the active profile's global instructions without discarding existing rules. Resolve installed skills through that profile's catalog. Avoid duplicate copies of the same skill across discovery locations.
 4. Start a fresh context and verify that the agreements and updated skill descriptions are supplied. Follow the actual host's instruction hierarchy and applicable repository rules.
 
 A useful setup request for another agent:
 
-> Install the ten skills from this repository using your supported skill-discovery mechanism. For Codex, merge adapters/codex/AGENTS.md into the active global instructions while preserving existing rules. Back up replaced files, keep sibling references intact, and verify the installed bytes and fresh-context loading. Report anything that could not be verified.
+> Install the eleven skills from this repository using your supported skill-discovery mechanism. For Codex, merge adapters/codex/AGENTS.md into the active global instructions while preserving existing rules. Back up replaced files, keep sibling references intact, and verify the installed bytes and fresh-context loading. Report anything that could not be verified.
 
 The folder format follows [Agent Skills](https://agentskills.io/specification). See [OpenAI's skill documentation](https://learn.chatgpt.com/docs/build-skills) and [global instructions documentation](https://learn.chatgpt.com/docs/agent-configuration/agents-md) for Codex discovery. A repository attachment alone does not guarantee native installation or permissions in every tool.
+
+The product-delivery additions selectively consolidate nine upstream PM skills into one new requirement workflow plus optional story-delivery and acceptance-coverage references. See [selection and refinement](docs/product-skills-selection.md).
 
 ## Review contract
 
@@ -56,4 +59,5 @@ Project-context handling, reliable autonomy, and meaning-preserving prose guidan
 
 ## Licensing
 
-The upstream MIT notice is retained for adapted material. No additional distribution license has been assigned here to the original package content.
+The upstream MIT notice is retained for the Renata adaptations. The three Product Manager Skills adaptations listed in [product provenance](product-skills-provenance.json) are licensed CC BY-NC-SA 4.0, with attribution and the [full license](LICENSES/CC-BY-NC-SA-4.0.txt) retained. The upstream author explicitly permits day-job use; see [selection and licensing scope](docs/product-skills-selection.md#distribution-and-use). No additional distribution license has been assigned here to unrelated original package content.
+

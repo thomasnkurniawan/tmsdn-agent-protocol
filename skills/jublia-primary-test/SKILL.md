@@ -13,6 +13,8 @@ Use supplied requirements/diffs when provided; do not access a repository outsid
 
 Cover the changed happy path, the reported regression, meaningful edge/failure states, and affected responsive or native behavior. Include preconditions and actions in `Case` and observable results in `Expected`. Preserve exact value contracts. Do not prescribe a test environment, fixture, or business rule without evidence.
 
+For multiple acceptance criteria, role/platform journeys, or ambiguous expected behavior, read [acceptance coverage](references/acceptance-coverage.md). Keep simple cases concise.
+
 Use [the primary-test template](references/template.md). The canonical columns are `Case | Expected | Result | Status | Screenshot`; leave execution fields blank. Use `Unknown` for unsupported risk or complexity ratings. Proposed cases are not executed tests.
 
 ## Delivery
@@ -25,3 +27,4 @@ Use [the primary-test template](references/template.md). The canonical columns a
 - Copy to clipboard only when requested and supported; report clipboard success only after the operation succeeds.
 
 Generating cases alone does not authorize creating a card or changing a Jira description. Reuse authorization and destination already supplied; do not ask again for known values.
+

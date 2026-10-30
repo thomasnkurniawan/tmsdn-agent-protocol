@@ -16,4 +16,7 @@ Build a plan around:
 5. **Delivery risk:** concrete failure modes, user/data impact, rollout controls, rollback constraints, and coordination needs.
 6. **Sequence and estimate:** dependency order, early uncertainty reduction, validation and release work. Give ranges with stated assumptions and separate effort from elapsed waiting time. Do not multiply arbitrary uncertainty factors or turn file counts into estimates.
 
+For epics, story splitting, MVPs, or prioritization, read [deliverable stories and prioritization](references/story-delivery.md). Keep the existing output concise for small tickets.
+
 Return a concise plan scaled to the work, with unresolved questions that can change scope, order, or estimate. If evidence cannot support a rating, owner, or date, mark it unknown. Planning does not authorize Jira writes, code changes, scheduling, or external messages.
+

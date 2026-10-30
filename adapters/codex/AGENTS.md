@@ -17,7 +17,9 @@ Use one primary workflow. Read the selected installed SKILL.md and only the refe
 - Features, bug fixes, and refactors: `engineering-standards` for context, current owner/contracts, reuse, scoped implementation, meaningful verification, and final diff inspection.
 - Frontend code review: `jublia-fe-reviewer`. Final/pre-merge/release review: `final-review`, with one report and independent Standards and Spec axes. Add `frontend-review-checklist` for affected product surfaces.
 - Technical investigation: `research`, using available primary evidence. OpenAI product/setup questions: the available `openai-docs` skill.
+- Product request assessment or PRD drafting/review: `product-requirements`. Live staging acceptance: the available `product-check` workflow. Preserve explicitly requested command formats.
 - PR description: `jublia-pr-description`. QA/primary-test scenarios: `jublia-primary-test`. Jira delivery planning: `jira-planning-framework`. Incident/RCA analysis: `jublia-issue-analysis`.
 - For substantial collaboration or an explicit protocol request: `thomas-working-protocol` supplies the detailed working and writing guidance. Simple chat and wording-only tasks can follow the defaults above directly.
 
 Resolve these names through the installed skill catalog; the local maintained copies are under `~/.codex/skills/<name>/SKILL.md`. Follow task-relevant repository instructions and host requirements. A workflow name does not authorize unrelated edits, external messages, publication, commits, or deployment. Add other workflows only for a distinct need; preserve applicable host/plugin requirements without inventing additional permission gates.
+

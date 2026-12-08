@@ -19,7 +19,7 @@ Select for Thomas's frontend product delivery: requirement assessment, Web/MFE/n
 ## Refinements
 
 - Keep existing skill names, primary-test table columns, Jira authorization boundaries, and one-primary-workflow routing.
-- Add one discoverable requirement workflow; preserve explicitly requested OpenCode command formats. Live staging acceptance still belongs to the available Product Check workflow.
+- Add one discoverable requirement workflow and preserve explicitly requested output formats. Use the available Product Check workflow for live staging acceptance.
 - Put advanced story and QA guidance behind conditional references rather than loading it for every task.
 - Remove fixed workshop durations, mandatory question sequences, automatic closing menus, speculative stakeholder motives, and arbitrary story-size thresholds.
 - Permit multiple related acceptance effects and explicit technical enabling tasks. Record real dependencies instead of claiming all stories ship independently.

@@ -26,18 +26,32 @@ Reusable workflows for evidence-first engineering, frontend review, QA, planning
 
 For short-form story ideas, choose storytelling first. For finished videos, it hands off to Remotion for production and verification. For factual infographics, use Remotion directly. Both groups retain the existing flat skill directory layout so installed skill paths and sibling references remain compatible.
 
-## Set up a tool
+## New device: clone and use
 
-1. Make the repository accessible to the target agent. [AGENTS.md](AGENTS.md) routes work to the relevant skill; load only the instructions and references needed for the task.
-2. Install the sibling skill folders under `skills/` through the tool's supported Agent Skills discovery mechanism. `final-review` depends on the reviewer and checklist, and the working protocol links to engineering-standards. Keep those relative relationships intact.
-3. For Codex, merge [the global working-agreements template](adapters/codex/AGENTS.md) into the active profile's global instructions without discarding existing rules. Resolve installed skills through that profile's catalog. Avoid duplicate copies of the same skill across discovery locations.
-4. Start a fresh context and verify that the agreements and updated skill descriptions are supplied. Follow the actual host's instruction hierarchy and applicable repository rules.
+### Use inside this repository (no install)
 
-A useful setup request for another agent:
+```sh
+git clone https://github.com/thomasnkurniawan/tmsdn-agent-protocol.git
+cd tmsdn-agent-protocol
+```
 
-> Install the skills from this repository using your supported skill-discovery mechanism. For Codex, merge adapters/codex/AGENTS.md into the active global instructions while preserving existing rules. Back up replaced files, keep sibling references intact, and verify the installed bytes and fresh-context loading. Report anything that could not be verified.
+Open the cloned folder in Codex. Its root AGENTS.md routes requests and the checked-in relative links under `.agents/skills/` allow automatic skill discovery on systems that support Git symlinks. There is one canonical copy of each skill in `skills/`. Run `git pull` to update.
 
-The folder format follows [Agent Skills](https://agentskills.io/specification). See [OpenAI's skill documentation](https://learn.chatgpt.com/docs/build-skills) and [global instructions documentation](https://learn.chatgpt.com/docs/agent-configuration/agents-md) for Codex discovery. A repository attachment alone does not guarantee native installation or permissions in every tool.
+### Use from any other project (one-time setup)
+
+After cloning, run this command with Python 3.9 or later:
+
+```sh
+python3 scripts/install.py --with-instructions
+```
+
+This links all skill directories into the current user's supported Codex skill catalog and merges a marked working-agreement section into their Codex profile instructions, preserving unrelated instructions and backing up existing content. The optional instructions flag can be omitted to install only skills. No credentials, external services, dependencies, or permissions are installed.
+
+On Windows without symlink support, use `python scripts/install.py --copy --with-instructions`; the verified copy mode supports rerunning after a pull to update unchanged managed copies. The installer refuses to overwrite different existing skills or install duplicate legacy names. Resolve reported conflicts by backing up and moving the conflicting entries, then rerun. Keep the checkout in place for link mode; `git pull` updates linked skills immediately, and rerun the installer to refresh the managed instructions. Restart Codex if discovery does not refresh; check the skill picker for `short-form-storytelling` or `engineering-standards`.
+
+For other tools, follow their supported Agent Skills discovery mechanism (install the sibling folders in `skills/` together). A clone does not sign you into Codex, connect Jira or GitHub, or restore voice and rendering tool credentials. Those are separate per-device/account capabilities.
+
+The folder format follows [Agent Skills](https://agentskills.io/specification). See [Codex skill discovery](https://learn.chatgpt.com/docs/build-skills) and [global instructions documentation](https://learn.chatgpt.com/docs/agent-configuration/agents-md).
 
 The product-delivery additions selectively consolidate nine upstream PM skills into one new requirement workflow plus optional story-delivery and acceptance-coverage references. See [selection and refinement](docs/product-skills-selection.md).
 
@@ -55,7 +69,7 @@ Run with Python 3.9 or later:
 python3 scripts/validate.py
 ```
 
-The dependency-free validator checks the restricted frontmatter subset used here, bundled Markdown references, file boundaries, and obvious machine/tenant/credential markers. It is not a general YAML parser or a behavioral certification.
+The dependency-free validator checks the restricted frontmatter subset used here, bundled Markdown references, repository skill discovery links, file boundaries, and obvious machine/tenant/credential markers. It is not a general YAML parser or a behavioral certification.
 
 [Evaluation notes](EVALUATION.md) distinguish format validation, focused output checks, and remaining gaps. [Reviewer regression cases](evals/review-regressions.json) include expected outcomes; [captured results](evals/results/reviewer/grading.json) retain evidence for the checked assertions. Repeat cases in fresh contexts when measuring reliability.
 

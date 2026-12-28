@@ -28,6 +28,26 @@ def validate(root):
         except (ValueError, TypeError) as exc:
             errors.append(f"{path.relative_to(root)}: {exc}")
 
+    discovery = root / ".agents" / "skills"
+    expected = {p.parent.name for p in skill_files}
+    if not discovery.is_dir():
+        errors.append("No repository skill discovery directory")
+    else:
+        entries = {p.name: p for p in discovery.iterdir()}
+        if set(entries) != expected:
+            errors.append("Repository discovery entries do not match canonical skills")
+        for name in expected & set(entries):
+            entry = entries[name]
+            canonical = root / "skills" / name
+            relative = f"../../skills/{name}"
+            if entry.is_symlink():
+                if entry.readlink().as_posix() != relative or entry.resolve() != canonical.resolve():
+                    errors.append(f"Invalid repository discovery link: {name}")
+            elif entry.is_file() and entry.read_text().strip() == relative:
+                print(f"NOTE: Git symlink checkout disabled for {name}; use installer --copy")
+            else:
+                errors.append(f"Invalid repository discovery entry: {name}")
+
     files = sorted(p for p in root.rglob("*") if p.is_file())
     for path in files:
         if not path.resolve().is_relative_to(root):

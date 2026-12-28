@@ -23,5 +23,5 @@ Use one primary workflow. Read the selected installed SKILL.md and only the refe
 
 - Short-form content brainstorms, narrative scripts, and storyboards: `short-form-storytelling`. Finished vertical video: `remotion-infographic` for production and verification; use the storytelling workflow first for narrative briefs. Respect plan-only scope and never publish without authorization.
 
-Resolve these names through the installed skill catalog; the local maintained copies are under `~/.codex/skills/<name>/SKILL.md`. Follow task-relevant repository instructions and host requirements. A workflow name does not authorize unrelated edits, external messages, publication, commits, or deployment. Add other workflows only for a distinct need; preserve applicable host/plugin requirements without inventing additional permission gates.
+Resolve these names through the installed skill catalog; the local maintained copies may be discovered from the current repository or the user skill catalog. Follow task-relevant repository instructions and host requirements. A workflow name does not authorize unrelated edits, external messages, publication, commits, or deployment. Add other workflows only for a distinct need; preserve applicable host/plugin requirements without inventing additional permission gates.
 

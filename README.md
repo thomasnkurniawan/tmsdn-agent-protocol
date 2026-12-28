@@ -2,7 +2,7 @@
 
 Reusable workflows for evidence-first engineering, frontend review, QA, planning, clear writing, and short-form video. The core agreement is to be a thinking partner, inspect evidence before acting, and ask only when permission, product intent, or a consequential tradeoff is unresolved.
 
-## Workflows
+## Work-related workflows
 
 | Need | Skill |
 | --- | --- |
@@ -17,7 +17,14 @@ Reusable workflows for evidence-first engineering, frontend review, QA, planning
 | Product request or PRD drafting/review | [product-requirements](skills/product-requirements/SKILL.md) |
 | Jira delivery planning | [jira-planning-framework](skills/jira-planning-framework/SKILL.md) |
 | Incident and root-cause analysis | [jublia-issue-analysis](skills/jublia-issue-analysis/SKILL.md) |
-| Vertical infographic videos with optional AI narration | [remotion-infographic](skills/remotion-infographic/SKILL.md) |
+## Content-related workflows
+
+| Need | Skill |
+| --- | --- |
+| Brainstorm content angles, narrative hooks, rehooks, scripts, and storyboards | [short-form-storytelling](skills/short-form-storytelling/SKILL.md) |
+| Render vertical infographics or story-driven videos with optional AI narration | [remotion-infographic](skills/remotion-infographic/SKILL.md) |
+
+For short-form story ideas, choose storytelling first. For finished videos, it hands off to Remotion for production and verification. For factual infographics, use Remotion directly. Both groups retain the existing flat skill directory layout so installed skill paths and sibling references remain compatible.
 
 ## Set up a tool
 

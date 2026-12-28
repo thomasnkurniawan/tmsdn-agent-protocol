@@ -21,5 +21,7 @@ Use one primary workflow. Read the selected installed SKILL.md and only the refe
 - PR description: `jublia-pr-description`. QA/primary-test scenarios: `jublia-primary-test`. Jira delivery planning: `jira-planning-framework`. Incident/RCA analysis: `jublia-issue-analysis`.
 - For substantial collaboration or an explicit protocol request: `thomas-working-protocol` supplies the detailed working and writing guidance. Simple chat and wording-only tasks can follow the defaults above directly.
 
+- Short-form content brainstorms, narrative scripts, and storyboards: `short-form-storytelling`. Finished vertical video: `remotion-infographic` for production and verification; use the storytelling workflow first for narrative briefs. Respect plan-only scope and never publish without authorization.
+
 Resolve these names through the installed skill catalog; the local maintained copies are under `~/.codex/skills/<name>/SKILL.md`. Follow task-relevant repository instructions and host requirements. A workflow name does not authorize unrelated edits, external messages, publication, commits, or deployment. Add other workflows only for a distinct need; preserve applicable host/plugin requirements without inventing additional permission gates.
 
